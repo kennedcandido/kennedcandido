@@ -32,15 +32,15 @@
 <img align="left" src="rtx2.png" width="160" alt="Avatar" />
 
 ```text
-     .--.       kenned@fedora
+     .--.       kenned@zephyrus
     |o_o |      -------------
-    |:_/ |      OS:    Fedora Linux 44 (x86_64)
+    |:_/ |      OS:    Windows 11 Pro (WSL Ubuntu)
    //   \ \     Host:  ROG Zephyrus G14
   (|     | )    Role:  Systems Analysis & Dev
  /'\_   _/`\    Core:  Automation & Systems
- \___)=(___/    Shell: zsh / bash
+ \___)=(___/    Shell: PowerShell / zsh
 
-kenned@fedora:~$ ./connect --target=network
+kenned@zephyrus:~$ ./connect --target=network
 [OK] Connected to Linkzy gateway.
 ```
 
